@@ -20,5 +20,7 @@ Each modes have an example inside the asset. If you have questions please reach 
 * One AnimNode written in C++ (AnimNode_AnimInstanceExtender)
 * VectorVariables for LiveMode passed to the AnimNode
 * RotatorVariables for LiveMode passed to the AnimNode
-* 
+* DataTable to store static bone modification data for AnimBP
+* Grouping of specific bone modification presets for AnimBP (such as BigHands, BigFoot, HeadlessKnight, etc.)
+* Simple array to store bone modification data for AnimBP (if you don't want datatables)
 * Provided example Mannequin setup in the ThirdPerson demo map for preset to demonstrate the power of the asset
