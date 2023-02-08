@@ -12,3 +12,13 @@ The current feature set focuses on anim instance based bone deformation such as 
 * **Simple:** If you don't need live variables, nor datatables you can simply specify all the scales, rotations, translations of the bones you need in a simple array.
 
 Each modes have an example inside the asset. If you have questions please reach out: rex.marketplace@gmail.com
+
+## Feature List
+* 3 different modes (listed/explained above): Live, DataTable, Simple
+* Bone Modification support: Scaling, Rotating, Translation
+* One parent AnimInstance class written in C++ (ExtendedAnimInstance)
+* One AnimNode written in C++ (AnimNode_AnimInstanceExtender)
+* VectorVariables for LiveMode passed to the AnimNode
+* RotatorVariables for LiveMode passed to the AnimNode
+* 
+* Provided example Mannequin setup in the ThirdPerson demo map for preset to demonstrate the power of the asset
