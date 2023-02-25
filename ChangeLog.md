@@ -1,1 +1,7 @@
- ...
+# V2.0
+* Fixed demo map content.
+* Introduced bone inheritance support for child bone manipulation.
+* "Enable Bone Modification" boolean added to the extender node exposed as Pin, so now you can have conditional bone modification.
+* Variable Reading process of the LIVE Mode has been optimized. Now you can pick from None (disabled), Interval (a time interval variable), and Manual. (A function can be invoked manually to read variables.)
+* BoneControl spaces are now configurable for Translation/Rotation/Scale.
+* BoneModificationModes are now configurable for Live Mode as well.
