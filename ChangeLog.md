@@ -1,4 +1,4 @@
-# V2.0
+# V2.0 - 2020-02-25
 * Fixed demo map content.
 * Introduced bone inheritance support for child bone manipulation.
 * "Enable Bone Modification" boolean added to the extender node exposed as Pin, so now you can have conditional bone modification.
