@@ -1,4 +1,4 @@
-# V2.0 - 2020-02-25
+# V2.0 - 2023-02-25
 * Fixed demo map content.
 * Introduced bone inheritance support for child bone manipulation.
 * Demo map extended with example of inheritance support. (The case of the hand and the finger.)
